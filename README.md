@@ -1,4 +1,4 @@
-# Arduino GPS Project 🚀
+# Arduino GPS 🚀
 
 ## 📌 Overview
 
@@ -166,7 +166,7 @@ You can upgrade this project by adding:
 ## 📂 Project Structure
 
 ```
-Arduino-GPS-Project/
+Arduino-GPS/
 │
 ├── Arduino_GPS.ino
 ├── README.md
